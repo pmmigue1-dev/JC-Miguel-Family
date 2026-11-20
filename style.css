@@ -1,0 +1,320 @@
+
+/* Global Color Variables */
+:root {
+    --text: #000000;
+    --background: #ebc6af;
+    --primary: #40663f;
+    --secondary: #c01111;
+    --accent: #e9db76;
+}
+
+/* ===================================
+   FAMILY FOOD BUSINESS
+   Modern & Elegant Website Design
+=================================== */
+
+/* Global Color Variables */
+:root {
+    --text: #000000;
+    --background: #ebc6af;
+    --primary: #40663f;
+    --secondary: #c01111;
+    --accent: #e9db76;
+}
+
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: var(--background);
+    padding: 25px 40px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    width: 100px;
+    height: 90px;
+    border: 2px solid var(--primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.business-name h1 {
+    color: var(--text);
+    font-size: 32px;
+    margin: 0;
+}
+
+.business-name p {
+    color: var(--primary);
+    font-style: italic;
+    margin: 5px 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: var(--primary);
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+}
+
+/* Featured Banner */
+.banner {
+    background-color: var(--primary);
+    color: #ffffff;
+    text-align: center;
+    padding: 65px 20px;
+    margin: 25px auto;
+    max-width: 1200px;
+    border-radius: 8px;
+}
+
+.banner h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+/* Main Page Layout */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Content Sections */
+.story,
+.menu,
+.reviews,
+.social,
+.quick-links {
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.story h2,
+.menu h2,
+.reviews h2,
+.social h2,
+.quick-links h2 {
+    color: var(--primary);
+    border-bottom: 2px solid var(--background);
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Our Story */
+.story-content {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.story-image {
+    background-color: var(--background);
+    border: 1px solid var(--primary);
+    width: 180px;
+    min-height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    flex-shrink: 0;
+}
+
+.story a {
+    display: inline-block;
+    background-color: var(--secondary);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.story a:hover {
+    background-color: var(--primary);
+}
+
+/* Popular Menu Items */
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.menu-item {
+    background-color: var(--background);
+    border: 1px solid var(--primary);
+    padding: 25px 10px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.menu-item:hover {
+    background-color: var(--accent);
+}
+
+/* Customer Reviews */
+.reviews {
+    min-height: 150px;
+}
+
+/* Sidebar */
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.social {
+    text-align: center;
+}
+
+.social-placeholder {
+    background-color: var(--background);
+    padding: 40px 15px;
+    border: 1px solid var(--primary);
+    border-radius: 5px;
+}
+
+.social p {
+    color: var(--secondary);
+    font-weight: bold;
+}
+
+.quick-links ul {
+    padding-left: 20px;
+}
+
+.quick-links li {
+    margin-bottom: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--background);
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+    border-top: 3px solid var(--primary);
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer p:nth-child(2) {
+    color: var(--primary);
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Tablet Layout */
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 20px;
+    }
+}
+
+/* Smartphone Layout */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .business-name h1 {
+        font-size: 26px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .banner {
+        margin: 15px;
+        padding: 40px 15px;
+    }
+
+    .banner h2 {
+        font-size: 25px;
+    }
+
+    .story-content {
+        flex-direction: column;
+    }
+
+    .story-image {
+        width: 100%;
+    }
+
+    .menu-items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
