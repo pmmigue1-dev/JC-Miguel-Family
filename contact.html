@@ -11,12 +11,9 @@
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
     <header class="site-header">
-        <a class="brand-mark" href="index.html" aria-label="J&C Miguel home">J&amp;C</a>
-        <div class="business-name">
-            <p class="brand-kicker">A family food business</p>
-            <h1>J&amp;C Miguel Family O'odham Hihidod</h1>
-            <p class="tagline">A Taste of Family Tradition</p>
-        </div>
+        <a class="brand-banner-link" href="index.html" aria-label="J&C Miguel Family O'odham Hihidod home">
+            <img class="brand-banner-image" src="IMAGES/Logo.png" alt="J&C Miguel Family O'odham Hihidod — Been in business for over 50 years; catering upon request">
+        </a>
     </header>
     <nav class="site-nav" aria-label="Main navigation">
         <ul>
@@ -30,28 +27,80 @@
     </nav>
     <section class="page-banner" aria-labelledby="page-title">
         <p class="eyebrow">We would love to hear from you</p>
-        <h2 id="page-title">Contact Us</h2>
+        <h1 id="page-title">Contact Us</h1>
         <p>Questions about the menu, upcoming events, or catering? Use the information below to get in touch.</p>
     </section>
     <main id="main-content" class="content-wrap home-layout">
         <div class="primary-content">
-            <section class="panel"><p class="section-kicker">Send a message</p><h2>Contact the Family Business</h2><p>Use this form layout to share a question or provide details about an event. The form is a front-end design for this class project; it does not send or store submissions until a processing service is connected.</p>
-                <form class="contact-form" action="#" method="post">
-                    <div class="form-row"><div class="form-field"><label for="name">Name</label><input type="text" id="name" name="name" placeholder="Your name" required></div><div class="form-field">
-                        <label for="email">Email Address</label>
-                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
-                    </div>
-                    <div class="form-field">
-    <label for="phone">Phone Number</label>
-    <input type="tel" id="phone" name="phone"
-        placeholder="Enter your phone number">
-</div>
-                </div>
-                    <div class="form-field"><label for="subject">What are you contacting us about?</label><select id="subject" name="subject" required><option value="">Select a topic</option><option value="menu">Menu question</option><option value="catering">Catering inquiry</option><option value="event">Event opportunity</option><option value="other">Other</option></select></div>
+            <section class="panel"><p class="section-kicker">Send a message</p><h2>Contact the Family Business</h2>
+            <p>
+                Have a question about our menu, upcoming events, or catering services?
+                Complete the form below, and we would love to hear from you.
+            </p>
 
-                    <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="6" placeholder="Write your message here" required></textarea></div>
-                    <button class="button" type="submit">Submit Inquiry</button>
-                </form>
+<form class="contact-form" action="#" method="post">
+
+    <div class="form-row">
+
+        <div class="form-field">
+            <label for="name">Name</label>
+            <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required>
+        </div>
+
+        <div class="form-field">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required>
+        </div>
+
+    </div>
+
+    <div class="form-field">
+        <label for="phone">Phone Number</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number">
+    </div>
+
+    <div class="form-field">
+        <label for="subject">What are you contacting us about?</label>
+        <select id="subject" name="subject" required>
+            <option value="">Select an inquiry type</option>
+            <option value="General Question">General Question</option>
+            <option value="Catering Request">Catering Request</option>
+            <option value="Event Opportunity">Event Opportunity</option>
+            <option value="Food Truck Location">Food Truck Location</option>
+            <option value="Other">Other</option>
+        </select>
+    </div>
+
+    <div class="form-field">
+        <label for="message">Message</label>
+        <textarea
+            id="message"
+            name="message"
+            rows="6"
+            placeholder="Tell us how we can help..."
+            required></textarea>
+    </div>
+
+    <button class="button" type="submit">
+        Submit Inquiry
+    </button>
+
+</form>
+
             </section>
         </div>
         <aside class="sidebar"><section class="sidebar-card"><p class="section-kicker">Connect</p><h2>Other Ways to Reach Us</h2><p>Contact our family business for questions about our menu, catering services, and upcoming events.</p>
